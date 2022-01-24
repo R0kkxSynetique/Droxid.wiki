@@ -2,7 +2,7 @@
 
 Il s'agit d'une application de communication textuel. Elle contient un système de groupe destiné à créer un espace d'échange. 
 
-# Fonctionnalité
+# Fonctionnalités
 
 1. Discuter sur un canal textuel global
 2. Création de discussions privées
