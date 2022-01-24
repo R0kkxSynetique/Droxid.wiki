@@ -1,29 +1,25 @@
-## Contexte
-Nous sommes un groupe de trois apprentis de troisième année en informatique au CPNV de Sainte-Croix. C'est un projet destiné à l'utilisation de c# pour la création d'une application de communication qui sera développée avec WPF pour le GUI. 
-
-
 ## Description
 
 Il s'agit d'une application de communication textuel. Elle contient un système de groupe destiné à créer un espace d'échange. 
 
-# features
+# Fonctionnalité
 
 1. Discuter sur un canal textuel global
 2. Création de discussions privées
 3. Afficher la liste des utilisateurs
 4. Guilde
-    1. Création et géstion de canaux de texte
-    2. Création de roles pour la gestion des permissions utilisateurs
+    1. Création et gestion de canaux de texte
+    2. Création de rôles pour la gestion des permissions utilisateurs
         1. Ecriture dans les canaux
         2. Lecture des canaux
-        3. Gèrer les permissions
+        3. Gérer les permissions
         4. Suppression de messages
-5. Tagger d'autres utilisateurs et roles dans les discussions
+5. Tagger d'autres utilisateurs et rôles dans les discussions
 6. Editer un message
 7. Envoyer des images
 8. Ajouter et gérer des amis
 9. Envoyer de fichier
-10. Réaction à des messages avec des emotes
+10. Réaction à des messages avec des émoticons
 11. Création et utilisation d'Emoji personnalisé
 12. Authentification
 
