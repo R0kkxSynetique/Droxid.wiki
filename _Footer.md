@@ -1,1 +1,1 @@
-[Tips for new devs](https://stackoverflow.com/) | [This is not an easter egg](https://static01.nyt.com/images/2019/02/05/world/05egg/15xp-egg-promo-superJumbo-v2.jpg) | [No inspiration] (https://discord.com/)
+[Tips for new devs](https://stackoverflow.com/) | [This is not an easter egg](https://static01.nyt.com/images/2019/02/05/world/05egg/15xp-egg-promo-superJumbo-v2.jpg) | [No inspiration](https://discord.com/)
