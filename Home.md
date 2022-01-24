@@ -1,1 +1,1 @@
-Welcome to the Droxid wiki!
+Bienvenue sur le wiki de Droxid!
