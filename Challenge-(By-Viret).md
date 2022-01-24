@@ -1,5 +1,8 @@
-# What's the challenge ?
-Deployement of distributed in this project. Basically Deploy a server in this application.
+# Quel est le défi?
+Deployement du distribué dans notre projet. Basiquement mettre en place un serveur.
 
-# What's the price ?
-three packs of choco-Bons
+# Quel est le prix?
+Trois paquets de choco-bons
+
+# Quel goût ça a?
+Très salé...
