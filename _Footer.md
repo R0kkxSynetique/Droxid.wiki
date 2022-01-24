@@ -1,1 +1,1 @@
-[Tips for new devs]()
+[Tips for new devs](https://github.com/R0kkxSynetique/Droxid/wiki?DoNotWokOnThisProject)
